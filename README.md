@@ -24,3 +24,7 @@ To install by hand, copy those three folders into `~/.config/herdr-app`, then pi
 It doesn't call the network, run programs or read files outside its own folder.
 
 All art is original and drawn for this layout. It is inspired by classic real-time strategy games but contains no game assets.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
