@@ -1,0 +1,111 @@
+{
+  "id": "root",
+  "type": "column",
+  "titlebar": "none",
+  "traffic_lights": [
+    16,
+    17
+  ],
+  "background": {
+    "gradient": [
+      "#4a443b",
+      "#1f1b16"
+    ],
+    "angle": 160
+  },
+  "terminal_padding": [
+    14,
+    12
+  ],
+  "preview": "layouts/board.svg",
+  "children": [
+    {
+      "id": "board-bar",
+      "type": "block",
+      "size": {
+        "px": 48
+      },
+      "window_drag": true,
+      "content": {
+        "mod": "agent-board",
+        "props": {
+          "bar": true,
+          "skin": "medieval"
+        }
+      }
+    },
+    {
+      "id": "board-main",
+      "type": "column",
+      "resizable": false,
+      "children": [
+        {
+          "id": "board-body",
+          "type": "row",
+          "padding": 12,
+          "gap": 12,
+          "divider": {
+            "width": 1,
+            "color": "#00000000",
+            "hover": "accent"
+          },
+          "children": [
+            {
+              "id": "board",
+              "type": "block",
+              "size": {
+                "weight": 3
+              },
+              "min": 560,
+              "content": {
+                "mod": "agent-board",
+                "props": {
+                  "skin": "medieval"
+                }
+              }
+            },
+            {
+              "id": "agent",
+              "type": "block",
+              "size": {
+                "weight": 2
+              },
+              "min": 320,
+              "background": "background",
+              "radius": 4,
+              "border": {
+                "width": 2,
+                "color": "#8f6f37"
+              },
+              "focus": {
+                "border": {
+                  "width": 2,
+                  "color": "#f2d98f"
+                }
+              },
+              "content": {
+                "agent": "focused"
+              }
+            }
+          ]
+        },
+        {
+          "id": "village",
+          "type": "block",
+          "size": {
+            "px": 74
+          },
+          "content": {
+            "mod": "agent-board",
+            "props": {
+              "village": true,
+              "skin": "medieval"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "theme": "board",
+  "ui_font": "Baskerville"
+}
